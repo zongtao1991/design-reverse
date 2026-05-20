@@ -1,0 +1,33 @@
+{
+  "name": "design-reverse",
+  "version": "1.0.0",
+  "description": "网页设计语义化逆向工程引擎 — 自动提取设计系统规律，输出 AI 可消费的 DESIGN.md",
+  "main": "index.js",
+  "bin": {
+    "design-reverse": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "client": "vite",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0",
+    "commander": "^13.0.0",
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "vue": "^3.5.0",
+    "@vitejs/plugin-vue": "^5.1.0",
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

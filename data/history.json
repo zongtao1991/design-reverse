@@ -1,0 +1,1710 @@
+[
+  {
+    "id": "202d3a12-6255-40a4-bba8-13f17221bcba",
+    "url": "https://www.pop-photo.com.cn/",
+    "title": "首页 - 大众摄影",
+    "elementCount": 527,
+    "cssVarsCount": 0,
+    "system": {
+      "meta": {
+        "title": "首页 - 大众摄影",
+        "url": "https://www.pop-photo.com.cn/",
+        "docWidth": 1440,
+        "docHeight": 3220,
+        "elementCount": 527,
+        "meta": {
+          "baidu-site-verification": "codeva-t9nVg20YLN",
+          "viewport": "initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+          "renderer": "webkit"
+        }
+      },
+      "colors": {
+        "palette": [
+          {
+            "color": {
+              "r": 51,
+              "g": 51,
+              "b": 51,
+              "a": 1
+            },
+            "count": 1382,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#333333",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 20
+            },
+            "semantic": [
+              "text-dark",
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 119,
+              "g": 119,
+              "b": 119,
+              "a": 1
+            },
+            "count": 706,
+            "roles": [
+              "text",
+              "border",
+              "background"
+            ],
+            "hex": "#777777",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 47
+            },
+            "semantic": [
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 66,
+              "g": 139,
+              "b": 202,
+              "a": 1
+            },
+            "count": 293,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#428bca",
+            "hsl": {
+              "h": 208,
+              "s": 56,
+              "l": 53
+            },
+            "semantic": [
+              "primary-candidate"
+            ]
+          },
+          {
+            "color": {
+              "r": 153,
+              "g": 153,
+              "b": 153,
+              "a": 1
+            },
+            "count": 160,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#999999",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 60
+            },
+            "semantic": [
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 248,
+              "g": 248,
+              "b": 248,
+              "a": 1
+            },
+            "count": 56,
+            "roles": [
+              "background",
+              "border",
+              "text"
+            ],
+            "hex": "#f8f8f8",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 97
+            },
+            "semantic": [
+              "background-light",
+              "surface",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 70,
+              "g": 70,
+              "b": 70,
+              "a": 1
+            },
+            "count": 35,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#464646",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 27
+            },
+            "semantic": [
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            },
+            "count": 13,
+            "roles": [
+              "background"
+            ],
+            "hex": "#000000",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 0
+            },
+            "semantic": [
+              "text-primary"
+            ]
+          },
+          {
+            "color": {
+              "r": 204,
+              "g": 204,
+              "b": 204,
+              "a": 1
+            },
+            "count": 11,
+            "roles": [
+              "background"
+            ],
+            "hex": "#cccccc",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 80
+            },
+            "semantic": [
+              "surface"
+            ]
+          },
+          {
+            "color": {
+              "r": 170,
+              "g": 51,
+              "b": 51,
+              "a": 1
+            },
+            "count": 7,
+            "roles": [
+              "background"
+            ],
+            "hex": "#aa3333",
+            "hsl": {
+              "h": 0,
+              "s": 54,
+              "l": 43
+            },
+            "semantic": [
+              "danger-candidate",
+              "accent-candidate"
+            ]
+          },
+          {
+            "color": {
+              "r": 0,
+              "g": 122,
+              "b": 255,
+              "a": 1
+            },
+            "count": 1,
+            "roles": [
+              "background"
+            ],
+            "hex": "#007aff",
+            "hsl": {
+              "h": 211,
+              "s": 100,
+              "l": 50
+            },
+            "semantic": [
+              "primary-candidate"
+            ]
+          }
+        ],
+        "contrastMatrix": [
+          {
+            "pair": [
+              "#333333",
+              "#777777"
+            ],
+            "ratio": 2.82,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#333333",
+              "#428bca"
+            ],
+            "ratio": 3.48,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#333333",
+              "#999999"
+            ],
+            "ratio": 4.43,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#333333",
+              "#f8f8f8"
+            ],
+            "ratio": 11.9,
+            "wcagAA": true,
+            "wcagAAA": true
+          },
+          {
+            "pair": [
+              "#777777",
+              "#428bca"
+            ],
+            "ratio": 1.23,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#777777",
+              "#999999"
+            ],
+            "ratio": 1.57,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#777777",
+              "#f8f8f8"
+            ],
+            "ratio": 4.22,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#428bca",
+              "#999999"
+            ],
+            "ratio": 1.28,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#428bca",
+              "#f8f8f8"
+            ],
+            "ratio": 3.42,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#999999",
+              "#f8f8f8"
+            ],
+            "ratio": 2.68,
+            "wcagAA": false,
+            "wcagAAA": false
+          }
+        ]
+      },
+      "typography": {
+        "families": [
+          {
+            "family": "Microsoft YaHei",
+            "count": 142
+          }
+        ],
+        "sizes": [
+          {
+            "size": 28,
+            "count": 7,
+            "tags": [
+              "h2"
+            ],
+            "weights": [
+              "500"
+            ],
+            "lineHeights": [
+              30.8
+            ],
+            "role": "heading-2"
+          },
+          {
+            "size": 22,
+            "count": 5,
+            "tags": [
+              "h3"
+            ],
+            "weights": [
+              "500"
+            ],
+            "lineHeights": [
+              24.2
+            ],
+            "role": "heading-3"
+          },
+          {
+            "size": 20,
+            "count": 26,
+            "tags": [
+              "p",
+              "span",
+              "h4"
+            ],
+            "weights": [
+              "400",
+              "700",
+              "500"
+            ],
+            "lineHeights": [
+              28.57,
+              22,
+              30
+            ],
+            "role": "heading-4"
+          },
+          {
+            "size": 18,
+            "count": 8,
+            "tags": [
+              "h4"
+            ],
+            "weights": [
+              "500"
+            ],
+            "lineHeights": [
+              19.8
+            ],
+            "role": "heading-4"
+          },
+          {
+            "size": 16,
+            "count": 22,
+            "tags": [
+              "a"
+            ],
+            "weights": [
+              "400",
+              "500"
+            ],
+            "lineHeights": [
+              20,
+              40,
+              17.6
+            ],
+            "role": "body"
+          },
+          {
+            "size": 14,
+            "count": 46,
+            "tags": [
+              "label",
+              "p",
+              "span",
+              "button",
+              "h5",
+              "a"
+            ],
+            "weights": [
+              "700",
+              "400",
+              "500"
+            ],
+            "lineHeights": [
+              32,
+              20,
+              14,
+              15.4
+            ],
+            "role": "heading-minor"
+          },
+          {
+            "size": 12,
+            "count": 28,
+            "tags": [
+              "label",
+              "span"
+            ],
+            "weights": [
+              "700",
+              "400"
+            ],
+            "lineHeights": [
+              17.14
+            ],
+            "role": "small"
+          }
+        ],
+        "scale": {
+          "ratio": 1.143,
+          "base": 14,
+          "closestNamed": "major-second",
+          "closestRatio": 1.125,
+          "deviation": 0.018
+        },
+        "weights": [
+          {
+            "weight": "400",
+            "count": 82
+          },
+          {
+            "weight": "500",
+            "count": 37
+          },
+          {
+            "weight": "700",
+            "count": 23
+          }
+        ]
+      },
+      "spacing": {
+        "baseUnit": 4,
+        "scale": [
+          {
+            "value": 5,
+            "multiple": 1,
+            "count": 106,
+            "token": "space-1"
+          },
+          {
+            "value": 6,
+            "multiple": 2,
+            "count": 8,
+            "token": "space-2"
+          },
+          {
+            "value": 10,
+            "multiple": 3,
+            "count": 202,
+            "token": "space-3"
+          },
+          {
+            "value": 15,
+            "multiple": 4,
+            "count": 60,
+            "token": "space-4"
+          },
+          {
+            "value": 20,
+            "multiple": 5,
+            "count": 108,
+            "token": "space-5"
+          },
+          {
+            "value": 25,
+            "multiple": 6,
+            "count": 9,
+            "token": "space-6"
+          },
+          {
+            "value": 63,
+            "multiple": 16,
+            "count": 7,
+            "token": "space-16"
+          }
+        ],
+        "rawDistribution": [
+          [
+            10,
+            202
+          ],
+          [
+            20,
+            108
+          ],
+          [
+            5,
+            106
+          ],
+          [
+            15,
+            60
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            476,
+            12
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            63,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            125,
+            4
+          ],
+          [
+            244,
+            3
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            373,
+            2
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            94,
+            1
+          ]
+        ]
+      },
+      "components": {
+        "buttons": {
+          "count": 15,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgb(170, 51, 51)",
+              "color": "rgb(255, 255, 255)",
+              "count": 7,
+              "borderRadius": "0px"
+            },
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(51, 51, 51)",
+              "count": 5,
+              "borderRadius": "0px"
+            },
+            {
+              "backgroundColor": "rgb(204, 204, 204)",
+              "color": "rgb(102, 102, 102)",
+              "count": 3,
+              "borderRadius": "0px"
+            }
+          ]
+        },
+        "inputs": {
+          "count": 1,
+          "commonStyles": {
+            "borderRadius": "4px",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgb(204, 204, 204)",
+              "color": "rgb(255, 255, 255)",
+              "count": 1,
+              "borderRadius": "4px"
+            }
+          ]
+        },
+        "navItems": {
+          "count": 2,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(51, 51, 51)",
+              "count": 1,
+              "borderRadius": "0px"
+            },
+            {
+              "backgroundColor": "rgb(248, 248, 248)",
+              "color": "rgb(51, 51, 51)",
+              "count": 1,
+              "borderRadius": "0px"
+            }
+          ]
+        },
+        "images": {
+          "count": 26,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(119, 119, 119)",
+              "count": 26,
+              "borderRadius": "0px"
+            }
+          ]
+        }
+      },
+      "layout": {
+        "flexCount": 11,
+        "gridCount": 0,
+        "absoluteCount": 17,
+        "fixedCount": 1,
+        "gridPatterns": [],
+        "containerWidths": [
+          1170,
+          1190
+        ],
+        "dominantLayout": "flexbox"
+      },
+      "decorations": {
+        "borderRadii": [
+          {
+            "value": "100%",
+            "count": 16
+          },
+          {
+            "value": "4px",
+            "count": 6
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(0, 0, 0, 0.075) 0px 1px 1px 0px inset",
+            "count": 1
+          }
+        ]
+      },
+      "cssVars": {
+        "colors": {},
+        "spacing": {},
+        "typography": {},
+        "other": {}
+      }
+    },
+    "markdown": "# DESIGN.md\n\n> Auto-extracted design system from [首页 - 大众摄影](https://www.pop-photo.com.cn/)\n> Generated: 2026-04-28T18:35:03.990Z | Elements analyzed: 527\n\n## Color System\n\n### Palette\n\n| Token | Hex | HSL | Role | Usage | Semantic |\n|-------|-----|-----|------|-------|----------|\n| color-1 | `#333333` | 0/0%/20% | text, border | 1382× | text-dark, text, border |\n| color-2 | `#777777` | 0/0%/47% | text, border, background | 706× | border |\n| color-3 | `#428bca` | 208/56%/53% | text, border | 293× | primary-candidate |\n| color-4 | `#999999` | 0/0%/60% | text, border | 160× | border |\n| color-5 | `#f8f8f8` | 0/0%/97% | background, border, text | 56× | background-light, surface, border |\n| color-6 | `#464646` | 0/0%/27% | text, border | 35× | text, border |\n| color-7 | `#000000` | 0/0%/0% | background | 13× | text-primary |\n| color-8 | `#cccccc` | 0/0%/80% | background | 11× | surface |\n| color-9 | `#aa3333` | 0/54%/43% | background | 7× | danger-candidate, accent-candidate |\n| color-10 | `#007aff` | 211/100%/50% | background | 1× | primary-candidate |\n\n### Contrast Matrix (Top 5)\n\n| Pair | Ratio | WCAG AA | WCAG AAA |\n|------|-------|---------|----------|\n| #333333 ↔ #777777 | 2.82:1 | ❌ | ❌ |\n| #333333 ↔ #428bca | 3.48:1 | ❌ | ❌ |\n| #333333 ↔ #999999 | 4.43:1 | ❌ | ❌ |\n| #333333 ↔ #f8f8f8 | 11.9:1 | ✅ | ✅ |\n| #777777 ↔ #428bca | 1.23:1 | ❌ | ❌ |\n| #777777 ↔ #999999 | 1.57:1 | ❌ | ❌ |\n| #777777 ↔ #f8f8f8 | 4.22:1 | ❌ | ❌ |\n| #428bca ↔ #999999 | 1.28:1 | ❌ | ❌ |\n| #428bca ↔ #f8f8f8 | 3.42:1 | ❌ | ❌ |\n| #999999 ↔ #f8f8f8 | 2.68:1 | ❌ | ❌ |\n\n## Typography\n\n### Font Stacks\n\n- `Microsoft YaHei` — 142 elements\n\n### Type Scale\n\n- Base: `14px`\n- Ratio: `1.143` (≈ major-second, deviation: 0.018)\n\n### Size Hierarchy\n\n| Size (px) | Role | Weights | Line Heights | Usage |\n|-----------|------|---------|--------------|-------|\n| 28 | heading-2 | 500 | 30.8 | 7× |\n| 22 | heading-3 | 500 | 24.2 | 5× |\n| 20 | heading-4 | 400, 700, 500 | 28.57, 22, 30 | 26× |\n| 18 | heading-4 | 500 | 19.8 | 8× |\n| 16 | body | 400, 500 | 20, 40, 17.6 | 22× |\n| 14 | heading-minor | 700, 400, 500 | 32, 20, 14 | 46× |\n| 12 | small | 700, 400 | 17.14 | 28× |\n\n### Weight Distribution\n\n- `400` — 82×\n- `500` — 37×\n- `700` — 23×\n\n## Spacing System\n\nBase unit: `4px`\n\n### Scale\n\n| Token | Value | Multiple | Usage |\n|-------|-------|----------|-------|\n| space-1 | 5px | 1× base | 106× |\n| space-2 | 6px | 2× base | 8× |\n| space-3 | 10px | 3× base | 202× |\n| space-4 | 15px | 4× base | 60× |\n| space-5 | 20px | 5× base | 108× |\n| space-6 | 25px | 6× base | 9× |\n| space-16 | 63px | 16× base | 7× |\n\n### Raw Distribution (Top 20)\n\n```\n  10px  ██████████████████████████████████████████████████ (202)\n  20px  ██████████████████████████████████████████████████ (108)\n   5px  ██████████████████████████████████████████████████ (106)\n  15px  ██████████████████████████████████████████████████ (60)\n  12px  ███████████████████████ (23)\n 476px  ████████████ (12)\n  25px  █████████ (9)\n   6px  ████████ (8)\n  16px  ████████ (8)\n  23px  ███████ (7)\n  63px  ███████ (7)\n   1px  █████ (5)\n   4px  ████ (4)\n 125px  ████ (4)\n 244px  ███ (3)\n  22px  ██ (2)\n  24px  ██ (2)\n 373px  ██ (2)\n  28px  █ (1)\n  94px  █ (1)\n```\n\n## Component Patterns\n\n### buttons (15)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `14px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgb(170, 51, 51) | rgb(255, 255, 255) | 0px | 7× |\n| rgba(0, 0, 0, 0) | rgb(51, 51, 51) | 0px | 5× |\n| rgb(204, 204, 204) | rgb(102, 102, 102) | 0px | 3× |\n\n### inputs (1)\n\nCommon styles:\n- borderRadius: `4px`\n- fontSize: `14px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgb(204, 204, 204) | rgb(255, 255, 255) | 4px | 1× |\n\n### navItems (2)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `14px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0) | rgb(51, 51, 51) | 0px | 1× |\n| rgb(248, 248, 248) | rgb(51, 51, 51) | 0px | 1× |\n\n### images (26)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `14px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0) | rgb(119, 119, 119) | 0px | 26× |\n\n## Layout\n\n- Dominant: **flexbox**\n- Flex containers: 11\n- Grid containers: 0\n- Fixed elements: 1\n- Absolute elements: 17\n- Container widths: 1170px, 1190px\n\n## Decorations\n\n### Border Radii\n\n- `100%` — 16×\n- `4px` — 6×\n\n### Box Shadows\n\n- `rgba(0, 0, 0, 0.075) 0px 1px 1px 0px inset` — 1×\n\n---\n\n## AI Consumption Guide\n\nThis file is structured for direct consumption by AI coding assistants.\n\n### Quick Reference\n\n```yaml\ncolors:\n  primary: \"#428bca\"\n  text: \"#333333\"\n  background: \"#f8f8f8\"\n  palette-1: \"#333333\"  # text-dark, 1382×\n  palette-2: \"#777777\"  # border, 706×\n  palette-3: \"#428bca\"  # primary-candidate, 293×\n  palette-4: \"#999999\"  # border, 160×\n  palette-5: \"#f8f8f8\"  # background-light, 56×\n  palette-6: \"#464646\"  # text, 35×\n\ntypography:\n  primary-font: \"Microsoft YaHei\"\n  base-size: 14px\n  scale-ratio: 1.143\n\nspacing:\n  base: 4px\n  space-1: 5px\n  space-2: 6px\n  space-3: 10px\n  space-4: 15px\n  space-5: 20px\n  space-6: 25px\n  space-16: 63px\n\nlayout:\n  type: flexbox\n  max-width: 1170px\n```\n",
+    "createdAt": "2026-04-28T18:35:03.990Z"
+  },
+  {
+    "id": "1d350a47-dc41-4bef-9c24-1b869522b168",
+    "url": "https://www.veer.com/photo/",
+    "title": "摄影照片_高清摄影图片网站-Veer图库",
+    "elementCount": 3641,
+    "cssVarsCount": 0,
+    "system": {
+      "meta": {
+        "title": "摄影照片_高清摄影图片网站-Veer图库",
+        "url": "https://www.veer.com/photo/",
+        "docWidth": 1440,
+        "docHeight": 5991,
+        "elementCount": 3641,
+        "meta": {
+          "description": "Veer图库通过照片专栏分享热门摄影照片，满足大家对于高清摄影图片的需求，更多正版摄影图片下载，请关注高清摄影图片网站：Veer图库",
+          "keywords": "摄影图片,摄影照片,高清摄影图片",
+          "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no",
+          "renderer": "webkit|ie-comp|ie-stand",
+          "format-detection": "telephone=no",
+          "apple-mobile-web-app-capable": "yes",
+          "apple-mobile-web-app-status-bar-style": "black-translucent",
+          "baidu-site-verification": "code-iDYIiCYRin"
+        }
+      },
+      "colors": {
+        "palette": [
+          {
+            "color": {
+              "r": 71,
+              "g": 71,
+              "b": 71,
+              "a": 1
+            },
+            "count": 7160,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#474747",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 28
+            },
+            "semantic": [
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 0,
+              "g": 164,
+              "b": 136,
+              "a": 1
+            },
+            "count": 5326,
+            "roles": [
+              "background",
+              "text",
+              "border"
+            ],
+            "hex": "#00a488",
+            "hsl": {
+              "h": 170,
+              "s": 100,
+              "l": 32
+            },
+            "semantic": [
+              "text",
+              "accent-candidate"
+            ]
+          },
+          {
+            "color": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 1
+            },
+            "count": 4745,
+            "roles": [
+              "text",
+              "border",
+              "background"
+            ],
+            "hex": "#000000",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 0
+            },
+            "semantic": [
+              "text-primary",
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            },
+            "count": 396,
+            "roles": [
+              "text",
+              "background",
+              "border"
+            ],
+            "hex": "#ffffff",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 100
+            },
+            "semantic": [
+              "background-light",
+              "surface",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 151,
+              "g": 151,
+              "b": 151,
+              "a": 1
+            },
+            "count": 101,
+            "roles": [
+              "background",
+              "border",
+              "text"
+            ],
+            "hex": "#979797",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 59
+            },
+            "semantic": [
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 127,
+              "g": 127,
+              "b": 127,
+              "a": 1
+            },
+            "count": 77,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#7f7f7f",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 50
+            },
+            "semantic": [
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 51,
+              "g": 51,
+              "b": 51,
+              "a": 1
+            },
+            "count": 65,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#333333",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 20
+            },
+            "semantic": [
+              "text-dark",
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 180,
+              "g": 185,
+              "b": 185,
+              "a": 1
+            },
+            "count": 31,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#b4b9b9",
+            "hsl": {
+              "h": 180,
+              "s": 3,
+              "l": 72
+            },
+            "semantic": [
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 102,
+              "g": 102,
+              "b": 102,
+              "a": 1
+            },
+            "count": 19,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#666666",
+            "hsl": {
+              "h": 0,
+              "s": 0,
+              "l": 40
+            },
+            "semantic": [
+              "text",
+              "border"
+            ]
+          },
+          {
+            "color": {
+              "r": 237,
+              "g": 7,
+              "b": 52,
+              "a": 1
+            },
+            "count": 10,
+            "roles": [
+              "text",
+              "border"
+            ],
+            "hex": "#ed0734",
+            "hsl": {
+              "h": 348,
+              "s": 94,
+              "l": 48
+            },
+            "semantic": [
+              "danger-candidate"
+            ]
+          },
+          {
+            "color": {
+              "r": 24,
+              "g": 26,
+              "b": 26,
+              "a": 1
+            },
+            "count": 1,
+            "roles": [
+              "background"
+            ],
+            "hex": "#181a1a",
+            "hsl": {
+              "h": 180,
+              "s": 4,
+              "l": 10
+            },
+            "semantic": [
+              "text-primary"
+            ]
+          }
+        ],
+        "contrastMatrix": [
+          {
+            "pair": [
+              "#474747",
+              "#00a488"
+            ],
+            "ratio": 2.95,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#474747",
+              "#000000"
+            ],
+            "ratio": 2.26,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#474747",
+              "#ffffff"
+            ],
+            "ratio": 9.29,
+            "wcagAA": true,
+            "wcagAAA": true
+          },
+          {
+            "pair": [
+              "#474747",
+              "#979797"
+            ],
+            "ratio": 3.18,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#00a488",
+              "#000000"
+            ],
+            "ratio": 6.67,
+            "wcagAA": true,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#00a488",
+              "#ffffff"
+            ],
+            "ratio": 3.15,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#00a488",
+              "#979797"
+            ],
+            "ratio": 1.08,
+            "wcagAA": false,
+            "wcagAAA": false
+          },
+          {
+            "pair": [
+              "#000000",
+              "#ffffff"
+            ],
+            "ratio": 21,
+            "wcagAA": true,
+            "wcagAAA": true
+          },
+          {
+            "pair": [
+              "#000000",
+              "#979797"
+            ],
+            "ratio": 7.19,
+            "wcagAA": true,
+            "wcagAAA": true
+          },
+          {
+            "pair": [
+              "#ffffff",
+              "#979797"
+            ],
+            "ratio": 2.92,
+            "wcagAA": false,
+            "wcagAAA": false
+          }
+        ]
+      },
+      "typography": {
+        "families": [
+          {
+            "family": "Helvetica Neue",
+            "count": 59
+          },
+          {
+            "family": "iStock Maquette",
+            "count": 49
+          }
+        ],
+        "sizes": [
+          {
+            "size": 24,
+            "count": 1,
+            "tags": [
+              "h1"
+            ],
+            "weights": [
+              "600"
+            ],
+            "lineHeights": [
+              33
+            ],
+            "role": "heading-1"
+          },
+          {
+            "size": 22,
+            "count": 1,
+            "tags": [
+              "h2"
+            ],
+            "weights": [
+              "400"
+            ],
+            "lineHeights": [
+              30.8
+            ],
+            "role": "heading-2"
+          },
+          {
+            "size": 21,
+            "count": 6,
+            "tags": [
+              "h2"
+            ],
+            "weights": [
+              "400"
+            ],
+            "lineHeights": [
+              29.4
+            ],
+            "role": "heading-2"
+          },
+          {
+            "size": 20,
+            "count": 3,
+            "tags": [
+              "strong",
+              "span"
+            ],
+            "weights": [
+              "900",
+              "400"
+            ],
+            "lineHeights": [
+              30,
+              24
+            ],
+            "role": "subheading"
+          },
+          {
+            "size": 18,
+            "count": 1,
+            "tags": [
+              "button"
+            ],
+            "weights": [
+              "400"
+            ],
+            "lineHeights": [
+              35
+            ],
+            "role": "subheading"
+          },
+          {
+            "size": 16,
+            "count": 54,
+            "tags": [
+              "a",
+              "span",
+              "h2",
+              "li"
+            ],
+            "weights": [
+              "400",
+              "500",
+              "600"
+            ],
+            "lineHeights": [
+              44,
+              16,
+              24,
+              22.4,
+              30,
+              25.6
+            ],
+            "role": "heading-2"
+          },
+          {
+            "size": 14,
+            "count": 33,
+            "tags": [
+              "span",
+              "label",
+              "p",
+              "a",
+              "div",
+              "h6"
+            ],
+            "weights": [
+              "600",
+              "400",
+              "500"
+            ],
+            "lineHeights": [
+              50,
+              44,
+              20,
+              40,
+              49,
+              33,
+              22.4
+            ],
+            "role": "heading-minor"
+          },
+          {
+            "size": 12,
+            "count": 9,
+            "tags": [
+              "sup",
+              "span",
+              "p",
+              "a"
+            ],
+            "weights": [
+              "400",
+              "600",
+              "500"
+            ],
+            "lineHeights": [
+              16,
+              12,
+              24
+            ],
+            "role": "small"
+          }
+        ],
+        "scale": {
+          "ratio": 1.111,
+          "base": 14,
+          "closestNamed": "major-second",
+          "closestRatio": 1.125,
+          "deviation": 0.014
+        },
+        "weights": [
+          {
+            "weight": "400",
+            "count": 64
+          },
+          {
+            "weight": "500",
+            "count": 28
+          },
+          {
+            "weight": "600",
+            "count": 14
+          },
+          {
+            "weight": "900",
+            "count": 2
+          }
+        ]
+      },
+      "spacing": {
+        "baseUnit": 4,
+        "scale": [
+          {
+            "value": 5,
+            "multiple": 1,
+            "count": 1012,
+            "token": "space-1"
+          },
+          {
+            "value": 8,
+            "multiple": 2,
+            "count": 749,
+            "token": "space-2"
+          },
+          {
+            "value": 10,
+            "multiple": 3,
+            "count": 311,
+            "token": "space-3"
+          },
+          {
+            "value": 16,
+            "multiple": 4,
+            "count": 90,
+            "token": "space-4"
+          },
+          {
+            "value": 18,
+            "multiple": 5,
+            "count": 497,
+            "token": "space-5"
+          },
+          {
+            "value": 22,
+            "multiple": 6,
+            "count": 2,
+            "token": "space-6"
+          },
+          {
+            "value": 30,
+            "multiple": 8,
+            "count": 17,
+            "token": "space-8"
+          },
+          {
+            "value": 35,
+            "multiple": 9,
+            "count": 251,
+            "token": "space-9"
+          },
+          {
+            "value": 40,
+            "multiple": 10,
+            "count": 8,
+            "token": "space-10"
+          },
+          {
+            "value": 50,
+            "multiple": 13,
+            "count": 2,
+            "token": "space-13"
+          },
+          {
+            "value": 60,
+            "multiple": 15,
+            "count": 15,
+            "token": "space-15"
+          }
+        ],
+        "rawDistribution": [
+          [
+            5,
+            1012
+          ],
+          [
+            8,
+            749
+          ],
+          [
+            6,
+            748
+          ],
+          [
+            18,
+            497
+          ],
+          [
+            10,
+            311
+          ],
+          [
+            35,
+            251
+          ],
+          [
+            16,
+            90
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            60,
+            15
+          ],
+          [
+            448,
+            12
+          ],
+          [
+            36,
+            11
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            40,
+            8
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            123,
+            4
+          ],
+          [
+            145,
+            4
+          ]
+        ]
+      },
+      "components": {
+        "buttons": {
+          "count": 748,
+          "commonStyles": {
+            "borderRadius": "8px",
+            "fontSize": "0px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0.6)",
+              "color": "rgb(0, 0, 0)",
+              "count": 744,
+              "borderRadius": "8px"
+            },
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "count": 1,
+              "borderRadius": "0px"
+            },
+            {
+              "backgroundColor": "rgb(2, 163, 136)",
+              "color": "rgb(255, 255, 255)",
+              "count": 1,
+              "borderRadius": "4px"
+            },
+            {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(71, 71, 71)",
+              "count": 1,
+              "borderRadius": "14px 0px 0px 14px"
+            },
+            {
+              "backgroundColor": "rgb(0, 164, 136)",
+              "color": "rgb(255, 255, 255)",
+              "count": 1,
+              "borderRadius": "4px"
+            }
+          ]
+        },
+        "inputs": {
+          "count": 3,
+          "commonStyles": {
+            "borderRadius": "4px",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(73, 80, 87)",
+              "count": 2,
+              "borderRadius": "4px"
+            },
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "count": 1,
+              "borderRadius": "0px"
+            }
+          ]
+        },
+        "cards": {
+          "count": 6,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(71, 71, 71)",
+              "count": 3,
+              "borderRadius": "0px"
+            },
+            {
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(127, 127, 127)",
+              "count": 2,
+              "borderRadius": "4px"
+            },
+            {
+              "backgroundColor": "rgb(0, 164, 136)",
+              "color": "rgb(71, 71, 71)",
+              "count": 1,
+              "borderRadius": "50%"
+            }
+          ]
+        },
+        "navItems": {
+          "count": 1,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "count": 1,
+              "borderRadius": "0px"
+            }
+          ]
+        },
+        "images": {
+          "count": 262,
+          "commonStyles": {
+            "borderRadius": "0px",
+            "fontSize": "0px",
+            "fontWeight": "500"
+          },
+          "variants": [
+            {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(2, 163, 136)",
+              "count": 262,
+              "borderRadius": "0px"
+            }
+          ]
+        }
+      },
+      "layout": {
+        "flexCount": 35,
+        "gridCount": 0,
+        "absoluteCount": 514,
+        "fixedCount": 4,
+        "gridPatterns": [],
+        "containerWidths": [],
+        "dominantLayout": "flexbox"
+      },
+      "decorations": {
+        "borderRadii": [
+          {
+            "value": "8px",
+            "count": 750
+          },
+          {
+            "value": "4px",
+            "count": 16
+          },
+          {
+            "value": "50%",
+            "count": 3
+          },
+          {
+            "value": "30px",
+            "count": 2
+          },
+          {
+            "value": "6px 8px 8px 1px",
+            "count": 1
+          },
+          {
+            "value": "10px",
+            "count": 1
+          },
+          {
+            "value": "14px 0px 0px 14px",
+            "count": 1
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(0, 155, 129, 0.15) 0px 0px 9px 0px",
+            "count": 3
+          },
+          {
+            "value": "rgba(222, 222, 222, 0.5) 0px 0px 10px 0px",
+            "count": 2
+          },
+          {
+            "value": "rgba(168, 179, 178, 0.5) 0px 4px 8px 0px",
+            "count": 1
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.1) 0px 0px 15px 0px",
+            "count": 1
+          },
+          {
+            "value": "rgb(223, 223, 223) 0px 0px 10px 0px",
+            "count": 1
+          }
+        ]
+      },
+      "cssVars": {
+        "colors": {},
+        "spacing": {},
+        "typography": {},
+        "other": {}
+      }
+    },
+    "markdown": "# DESIGN.md\n\n> Auto-extracted design system from [摄影照片_高清摄影图片网站-Veer图库](https://www.veer.com/photo/)\n> Generated: 2026-04-28T19:23:59.802Z | Elements analyzed: 3641\n\n## Color System\n\n### Palette\n\n| Token | Hex | HSL | Role | Usage | Semantic |\n|-------|-----|-----|------|-------|----------|\n| color-1 | `#474747` | 0/0%/28% | text, border | 7160× | text, border |\n| color-2 | `#00a488` | 170/100%/32% | background, text, border | 5326× | text, accent-candidate |\n| color-3 | `#000000` | 0/0%/0% | text, border, background | 4745× | text-primary, text, border |\n| color-4 | `#ffffff` | 0/0%/100% | text, background, border | 396× | background-light, surface, border |\n| color-5 | `#979797` | 0/0%/59% | background, border, text | 101× | border |\n| color-6 | `#7f7f7f` | 0/0%/50% | text, border | 77× | border |\n| color-7 | `#333333` | 0/0%/20% | text, border | 65× | text-dark, text, border |\n| color-8 | `#b4b9b9` | 180/3%/72% | text, border | 31× | border |\n| color-9 | `#666666` | 0/0%/40% | text, border | 19× | text, border |\n| color-10 | `#ed0734` | 348/94%/48% | text, border | 10× | danger-candidate |\n| color-11 | `#181a1a` | 180/4%/10% | background | 1× | text-primary |\n\n### Contrast Matrix (Top 5)\n\n| Pair | Ratio | WCAG AA | WCAG AAA |\n|------|-------|---------|----------|\n| #474747 ↔ #00a488 | 2.95:1 | ❌ | ❌ |\n| #474747 ↔ #000000 | 2.26:1 | ❌ | ❌ |\n| #474747 ↔ #ffffff | 9.29:1 | ✅ | ✅ |\n| #474747 ↔ #979797 | 3.18:1 | ❌ | ❌ |\n| #00a488 ↔ #000000 | 6.67:1 | ✅ | ❌ |\n| #00a488 ↔ #ffffff | 3.15:1 | ❌ | ❌ |\n| #00a488 ↔ #979797 | 1.08:1 | ❌ | ❌ |\n| #000000 ↔ #ffffff | 21:1 | ✅ | ✅ |\n| #000000 ↔ #979797 | 7.19:1 | ✅ | ✅ |\n| #ffffff ↔ #979797 | 2.92:1 | ❌ | ❌ |\n\n## Typography\n\n### Font Stacks\n\n- `Helvetica Neue` — 59 elements\n- `iStock Maquette` — 49 elements\n\n### Type Scale\n\n- Base: `14px`\n- Ratio: `1.111` (≈ major-second, deviation: 0.014)\n\n### Size Hierarchy\n\n| Size (px) | Role | Weights | Line Heights | Usage |\n|-----------|------|---------|--------------|-------|\n| 24 | heading-1 | 600 | 33 | 1× |\n| 22 | heading-2 | 400 | 30.8 | 1× |\n| 21 | heading-2 | 400 | 29.4 | 6× |\n| 20 | subheading | 900, 400 | 30, 24 | 3× |\n| 18 | subheading | 400 | 35 | 1× |\n| 16 | heading-2 | 400, 500, 600 | 44, 16, 24 | 54× |\n| 14 | heading-minor | 600, 400, 500 | 50, 44, 20 | 33× |\n| 12 | small | 400, 600, 500 | 16, 12, 24 | 9× |\n\n### Weight Distribution\n\n- `400` — 64×\n- `500` — 28×\n- `600` — 14×\n- `900` — 2×\n\n## Spacing System\n\nBase unit: `4px`\n\n### Scale\n\n| Token | Value | Multiple | Usage |\n|-------|-------|----------|-------|\n| space-1 | 5px | 1× base | 1012× |\n| space-2 | 8px | 2× base | 749× |\n| space-3 | 10px | 3× base | 311× |\n| space-4 | 16px | 4× base | 90× |\n| space-5 | 18px | 5× base | 497× |\n| space-6 | 22px | 6× base | 2× |\n| space-8 | 30px | 8× base | 17× |\n| space-9 | 35px | 9× base | 251× |\n| space-10 | 40px | 10× base | 8× |\n| space-13 | 50px | 13× base | 2× |\n| space-15 | 60px | 15× base | 15× |\n\n### Raw Distribution (Top 20)\n\n```\n   5px  ██████████████████████████████████████████████████ (1012)\n   8px  ██████████████████████████████████████████████████ (749)\n   6px  ██████████████████████████████████████████████████ (748)\n  18px  ██████████████████████████████████████████████████ (497)\n  10px  ██████████████████████████████████████████████████ (311)\n  35px  ██████████████████████████████████████████████████ (251)\n  16px  ██████████████████████████████████████████████████ (90)\n  20px  ██████████████████████ (22)\n  30px  █████████████████ (17)\n  60px  ███████████████ (15)\n 448px  ████████████ (12)\n  36px  ███████████ (11)\n  17px  ██████████ (10)\n  40px  ████████ (8)\n  12px  ██████ (6)\n  11px  █████ (5)\n  14px  █████ (5)\n   3px  ████ (4)\n 123px  ████ (4)\n 145px  ████ (4)\n```\n\n## Component Patterns\n\n### buttons (748)\n\nCommon styles:\n- borderRadius: `8px`\n- fontSize: `0px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0.6) | rgb(0, 0, 0) | 8px | 744× |\n| rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 0px | 1× |\n| rgb(2, 163, 136) | rgb(255, 255, 255) | 4px | 1× |\n| rgb(255, 255, 255) | rgb(71, 71, 71) | 14px 0px 0px 14px | 1× |\n| rgb(0, 164, 136) | rgb(255, 255, 255) | 4px | 1× |\n\n### inputs (3)\n\nCommon styles:\n- borderRadius: `4px`\n- fontSize: `14px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgb(255, 255, 255) | rgb(73, 80, 87) | 4px | 2× |\n| rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 0px | 1× |\n\n### cards (6)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `16px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0) | rgb(71, 71, 71) | 0px | 3× |\n| rgb(255, 255, 255) | rgb(127, 127, 127) | 4px | 2× |\n| rgb(0, 164, 136) | rgb(71, 71, 71) | 50% | 1× |\n\n### navItems (1)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `16px`\n- fontWeight: `400`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0) | rgb(255, 255, 255) | 0px | 1× |\n\n### images (262)\n\nCommon styles:\n- borderRadius: `0px`\n- fontSize: `0px`\n- fontWeight: `500`\n\nVariants:\n| Background | Text Color | Border Radius | Count |\n|------------|------------|---------------|-------|\n| rgba(0, 0, 0, 0) | rgb(2, 163, 136) | 0px | 262× |\n\n## Layout\n\n- Dominant: **flexbox**\n- Flex containers: 35\n- Grid containers: 0\n- Fixed elements: 4\n- Absolute elements: 514\n\n## Decorations\n\n### Border Radii\n\n- `8px` — 750×\n- `4px` — 16×\n- `50%` — 3×\n- `30px` — 2×\n- `6px 8px 8px 1px` — 1×\n- `10px` — 1×\n- `14px 0px 0px 14px` — 1×\n\n### Box Shadows\n\n- `rgba(0, 155, 129, 0.15) 0px 0px 9px 0px` — 3×\n- `rgba(222, 222, 222, 0.5) 0px 0px 10px 0px` — 2×\n- `rgba(168, 179, 178, 0.5) 0px 4px 8px 0px` — 1×\n- `rgba(0, 0, 0, 0.1) 0px 0px 15px 0px` — 1×\n- `rgb(223, 223, 223) 0px 0px 10px 0px` — 1×\n\n---\n\n## AI Consumption Guide\n\nThis file is structured for direct consumption by AI coding assistants.\n\n### Quick Reference\n\n```yaml\ncolors:\n  text: \"#474747\"\n  background: \"#ffffff\"\n  palette-1: \"#474747\"  # text, 7160×\n  palette-2: \"#00a488\"  # text, 5326×\n  palette-3: \"#000000\"  # text-primary, 4745×\n  palette-4: \"#ffffff\"  # background-light, 396×\n  palette-5: \"#979797\"  # border, 101×\n  palette-6: \"#7f7f7f\"  # border, 77×\n\ntypography:\n  primary-font: \"Helvetica Neue\"\n  secondary-font: \"iStock Maquette\"\n  base-size: 14px\n  scale-ratio: 1.111\n\nspacing:\n  base: 4px\n  space-1: 5px\n  space-2: 8px\n  space-3: 10px\n  space-4: 16px\n  space-5: 18px\n  space-6: 22px\n  space-8: 30px\n  space-9: 35px\n\nlayout:\n  type: flexbox\n```\n",
+    "createdAt": "2026-04-28T19:22:49.668Z"
+  },
+  {
+    "id": "b9f778bb-1c09-46dc-8c24-c4d83e34f064",
+    "url": "https://www.pinterest.com/#search",
+    "title": "https://www.pinterest.com/#search",
+    "elementCount": 0,
+    "cssVarsCount": 0,
+    "system": {
+      "meta": {
+        "title": "",
+        "url": "https://www.pinterest.com/#search",
+        "docWidth": 1440,
+        "docHeight": 900,
+        "elementCount": 0,
+        "meta": {}
+      },
+      "colors": {
+        "palette": [],
+        "contrastMatrix": []
+      },
+      "typography": {
+        "families": [],
+        "sizes": [],
+        "scale": {
+          "ratio": null,
+          "base": null,
+          "name": "insufficient-data"
+        },
+        "weights": []
+      },
+      "spacing": {
+        "baseUnit": 8,
+        "scale": [],
+        "rawDistribution": []
+      },
+      "components": {},
+      "layout": {
+        "flexCount": 0,
+        "gridCount": 0,
+        "absoluteCount": 0,
+        "fixedCount": 0,
+        "gridPatterns": [],
+        "containerWidths": [],
+        "dominantLayout": "flow"
+      },
+      "decorations": {
+        "borderRadii": [],
+        "shadows": []
+      },
+      "cssVars": {
+        "colors": {},
+        "spacing": {},
+        "typography": {},
+        "other": {}
+      }
+    },
+    "markdown": "# DESIGN.md\n\n> Auto-extracted design system from [https://www.pinterest.com/#search](https://www.pinterest.com/#search)\n> Generated: 2026-04-28T18:21:33.388Z | Elements analyzed: 0\n\n## Color System\n\n### Palette\n\n| Token | Hex | HSL | Role | Usage | Semantic |\n|-------|-----|-----|------|-------|----------|\n\n## Typography\n\n### Font Stacks\n\n\n### Type Scale\n\n\n### Size Hierarchy\n\n| Size (px) | Role | Weights | Line Heights | Usage |\n|-----------|------|---------|--------------|-------|\n\n### Weight Distribution\n\n\n## Spacing System\n\nBase unit: `8px`\n\n### Raw Distribution (Top 20)\n\n```\n```\n\n## Layout\n\n- Dominant: **flow**\n- Flex containers: 0\n- Grid containers: 0\n- Fixed elements: 0\n- Absolute elements: 0\n\n## Decorations\n\n---\n\n## AI Consumption Guide\n\nThis file is structured for direct consumption by AI coding assistants.\n\n### Quick Reference\n\n```yaml\ncolors:\n\ntypography:\n\nspacing:\n  base: 8px\n\nlayout:\n  type: flow\n```\n",
+    "createdAt": "2026-04-28T18:21:33.388Z"
+  }
+]
